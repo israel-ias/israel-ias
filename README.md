@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Israel Silva, I'm a Jesus follower, Bible reader, God’s son, happy husband, and father, biker, runner, entrepreneur, hustler, cooker, and software engineer<br>👀 I’m interested in airplanes and cars<br>🌱 I’m currently learning docker and node.js<br>💞️ I’m looking to collaborate on projects that call my attention<br>📫 How to reach me israel@iasdigitalgroup.com +1 786-403-8017
+👋 Hi, I’m Israel Silva, I'm a Jesus follower, Bible reader, God’s son, happy husband, and father, biker, runner, entrepreneur, hustler, cooker, and software engineer<br>👀 I’m interested in airplanes and cars<br>🌱 I’m currently learning docker and node.js<br>💞️ I’m looking to collaborate on projects that call my attention<br>📫 How to reach me israel@iasdg.com +1 786-403-8017
 
 
 ## 🌐 Socials:
